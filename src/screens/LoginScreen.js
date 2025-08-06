@@ -18,7 +18,9 @@ export default function LoginScreen({ navigation }) {
   async function handleEmailLogin() {
     try {
       await auth().signInWithEmailAndPassword(email, password);
-      navigation.replace('Home');
+      //navigation.replace('Home');
+      //// No manual navigation → App.js will auto-switch onAuthStateChanged
+      await facebookLogin()
     } catch (e) {
       console.log('Email login error:', e);
     }

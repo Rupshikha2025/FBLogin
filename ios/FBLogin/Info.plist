@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
   <key>FacebookClientToken</key>
-  <string>fd287aa72b336a8b54d197f2e2fc5a4f</string>
+  <string>fdd2153980aa389af1e5ad232ffa73b40f</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -27,14 +27,14 @@
 		<dict>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>fb628224200308872</string>
+				<string>fb1287373473025532</string>
 			</array>
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>FacebookAppID</key>
-	<string>628224200308872</string>
+	<string>1287373473025532</string>
 	<key>FacebookDisplayName</key>
 	<string>FBLogin</string>
 	<key>LSApplicationQueriesSchemes</key>
